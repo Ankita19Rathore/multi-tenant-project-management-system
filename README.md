@@ -1,4 +1,4 @@
-# Multi-Tenant Project Management System
+# Work-Hive : Multi-Tenant Project Management System
 
 This repository contains a **full-stack Software Engineer screening assignment** built using modern backend and frontend technologies.  
 The project demonstrates **clean architecture, multi-tenancy, GraphQL API design, and real frontend–backend integration**.
